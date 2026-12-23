@@ -1,0 +1,3 @@
+{
+  "functions": { "api/solana.js": { "maxDuration": 30 } }
+}
