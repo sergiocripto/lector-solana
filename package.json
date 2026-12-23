@@ -1,0 +1,7 @@
+{
+  "name": "lector-solana-criptotribu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lee las pools de liquidez de Solana de una billetera. Para la herramienta de alumnos de Criptotribu."
+}
